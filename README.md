@@ -29,9 +29,9 @@ distribuído com **compensação**, que justifica microsserviços e Saga de verd
 Cada serviço segue **Clean Architecture** (Domain → Application → Infrastructure → Api/Worker), com DI
 nativa, **Outbox/Inbox** transacional, Polly (resiliência), health checks e tracing distribuído.
 
-## Requisitos da vaga → onde são demonstrados
+## Capacidades demonstradas → status
 
-| Requisito | Onde | Status |
+| Capacidade | Onde | Status |
 |---|---|---|
 | OO + C#/ASP.NET Core | Todos os serviços (.NET 10 / C# 14) | 🟡 em construção |
 | Injeção de dependência | `IServiceCollection` em todos os serviços | 🟡 |
